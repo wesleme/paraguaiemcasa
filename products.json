@@ -1,0 +1,451 @@
+{
+ "loja": "Paraguai em casa",
+ "whatsapp": "5511984499496",
+ "atualizadoEm": "2026-12-03",
+ "produtos": [
+  {
+   "id": "iphone18pro-256",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 18 Pro",
+   "specs": [
+    "256GB",
+    "Lançamento 2026",
+    "Novo e lacrado"
+   ],
+   "cores": "Glacier e preto",
+   "preco": 9299,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone18pro-256.webp"
+  },
+  {
+   "id": "iphone18promax-256",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 18 Pro Max",
+   "specs": [
+    "256GB",
+    "Lançamento 2026",
+    "Novo e lacrado"
+   ],
+   "cores": "Preto",
+   "preco": 9899,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone18promax-256.webp"
+  },
+  {
+   "id": "iphone17-256",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 17",
+   "specs": [
+    "256GB",
+    "Tela 6,3\"",
+    "Novo e lacrado"
+   ],
+   "cores": "",
+   "preco": 6399,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone17-256.webp"
+  },
+  {
+   "id": "iphone17pro-256",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 17 Pro",
+   "specs": [
+    "256GB",
+    "Tela 6,3\"",
+    "Novo e lacrado"
+   ],
+   "cores": "Laranja-cósmico e azul-profundo",
+   "preco": 8199,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone17pro-256.webp"
+  },
+  {
+   "id": "iphone17promax-256",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 17 Pro Max",
+   "specs": [
+    "256GB",
+    "Tela 6,9\"",
+    "Novo e lacrado"
+   ],
+   "cores": "Laranja-cósmico",
+   "preco": 8699,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone17promax-256.webp"
+  },
+  {
+   "id": "iphone16-128",
+   "categoria": "Celulares",
+   "marca": "Apple",
+   "linha": "iPhone",
+   "nome": "iPhone 16",
+   "specs": [
+    "128GB",
+    "Tela 6,1\"",
+    "Novo e lacrado"
+   ],
+   "cores": "Preto, branco ou verde-acinzentado",
+   "preco": 5399,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/iphone16-128.webp"
+  },
+  {
+   "id": "ps5pro-2tb",
+   "categoria": "Games",
+   "marca": "Sony",
+   "linha": "PlayStation",
+   "nome": "PlayStation 5 Pro",
+   "specs": [
+    "2TB",
+    "Edição Digital"
+   ],
+   "cores": "",
+   "preco": 8399,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/ps5pro-2tb.webp"
+  },
+  {
+   "id": "xboxs-1tb",
+   "categoria": "Games",
+   "marca": "Microsoft",
+   "linha": "Xbox",
+   "nome": "Xbox Series S",
+   "specs": [
+    "1TB",
+    "Digital"
+   ],
+   "cores": "",
+   "preco": 4399,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/xboxs-1tb.webp"
+  },
+  {
+   "id": "switch2-256",
+   "categoria": "Games",
+   "marca": "Nintendo",
+   "linha": "Switch",
+   "nome": "Nintendo Switch 2",
+   "specs": [
+    "256GB",
+    "Console"
+   ],
+   "cores": "",
+   "preco": 4099,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/switch2-256.webp"
+  },
+  {
+   "id": "ipad11-128",
+   "categoria": "Tablets",
+   "marca": "Apple",
+   "linha": "iPad",
+   "nome": "iPad 11ª geração",
+   "specs": [
+    "128GB",
+    "Wi-Fi",
+    "Tela 11\""
+   ],
+   "cores": "Azul, rosa ou amarelo",
+   "preco": 3399,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/ipad11-128.webp"
+  },
+  {
+   "id": "djimini5pro",
+   "categoria": "Drones",
+   "marca": "DJI",
+   "linha": "Drone",
+   "nome": "DJI Mini 5 Pro",
+   "specs": [
+    "Câmera 4K",
+    "Kit básico"
+   ],
+   "cores": "",
+   "preco": 5899,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/djimini5pro.webp"
+  },
+  {
+   "id": "lavieestbelle-100",
+   "categoria": "Perfumes",
+   "marca": "Lancôme",
+   "linha": "Perfume feminino",
+   "nome": "La Vie Est Belle",
+   "specs": [
+    "Eau de Parfum",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 569.9,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/lavieestbelle-100.webp"
+  },
+  {
+   "id": "sauvage-edt-100",
+   "categoria": "Perfumes",
+   "marca": "Dior",
+   "linha": "Perfume masculino",
+   "nome": "Sauvage",
+   "specs": [
+    "Eau de Toilette",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 669.9,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/sauvage-edt-100.webp"
+  },
+  {
+   "id": "khamrah-100",
+   "categoria": "Perfumes",
+   "marca": "Lattafa",
+   "linha": "Perfume árabe unissex",
+   "nome": "Khamrah",
+   "specs": [
+    "Eau de Parfum",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 219.9,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/khamrah-100.webp"
+  },
+  {
+   "id": "1million-edt-100",
+   "categoria": "Perfumes",
+   "marca": "Paco Rabanne",
+   "linha": "Perfume masculino",
+   "nome": "1 Million",
+   "specs": [
+    "Eau de Toilette",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 429.9,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/1million-edt-100.webp"
+  },
+  {
+   "id": "jwblack-1l",
+   "categoria": "Bebidas",
+   "marca": "Johnnie Walker",
+   "linha": "Whisky",
+   "nome": "Johnnie Walker Black Label",
+   "specs": [
+    "12 anos",
+    "1 litro"
+   ],
+   "cores": "",
+   "preco": 209.9,
+   "status": "disponivel",
+   "maisVendido": true,
+   "aviso": "Venda proibida para menores de 18 anos",
+   "img": "img/jwblack-1l.webp"
+  },
+  {
+   "id": "mba13-m5-16-512",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Air",
+   "nome": "MacBook Air 13\" M5",
+   "specs": [
+    "Chip M5",
+    "16GB RAM",
+    "SSD 512GB",
+    "Tela 13,6\""
+   ],
+   "cores": "Azul-céu e estelar",
+   "preco": 8199,
+   "status": "disponivel",
+   "maisVendido": true,
+   "img": "img/mba13.webp"
+  },
+  {
+   "id": "mba13-m5-16-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Air",
+   "nome": "MacBook Air 13\" M5",
+   "specs": [
+    "Chip M5",
+    "16GB RAM",
+    "SSD 1TB",
+    "Tela 13,6\""
+   ],
+   "cores": "Azul-céu e estelar",
+   "preco": 10699,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mba13.webp"
+  },
+  {
+   "id": "mba13-m5-24-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Air",
+   "nome": "MacBook Air 13\" M5",
+   "specs": [
+    "Chip M5",
+    "24GB RAM",
+    "SSD 1TB",
+    "Tela 13,6\""
+   ],
+   "cores": "Estelar",
+   "preco": 12099,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mba13.webp"
+  },
+  {
+   "id": "mba15-m5-16-512",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Air",
+   "nome": "MacBook Air 15\" M5",
+   "specs": [
+    "Chip M5",
+    "16GB RAM",
+    "SSD 512GB",
+    "Tela 15,3\""
+   ],
+   "cores": "Azul-céu, meia-noite e prata",
+   "preco": 9899,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mba15.webp"
+  },
+  {
+   "id": "mba15-m5-24-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Air",
+   "nome": "MacBook Air 15\" M5",
+   "specs": [
+    "Chip M5",
+    "24GB RAM",
+    "SSD 1TB",
+    "Tela 15,3\""
+   ],
+   "cores": "Azul-céu e meia-noite",
+   "preco": 14299,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mba15.webp"
+  },
+  {
+   "id": "mbp14-m5-16-512",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Pro",
+   "nome": "MacBook Pro 14\" M5",
+   "specs": [
+    "Chip M5 10C/10G",
+    "16GB RAM",
+    "SSD 512GB",
+    "Tela 14,2\""
+   ],
+   "cores": "",
+   "preco": null,
+   "status": "consulta",
+   "maisVendido": false,
+   "img": "img/mbp14.webp"
+  },
+  {
+   "id": "mbp14-m5-16-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Pro",
+   "nome": "MacBook Pro 14\" M5",
+   "specs": [
+    "Chip M5 10C/10G",
+    "16GB RAM",
+    "SSD 1TB",
+    "Tela 14,2\""
+   ],
+   "cores": "Preto-espacial",
+   "preco": 13899,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mbp14.webp"
+  },
+  {
+   "id": "mbp14-m5-24-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Pro",
+   "nome": "MacBook Pro 14\" M5",
+   "specs": [
+    "Chip M5 10C/10G",
+    "24GB RAM",
+    "SSD 1TB",
+    "Tela 14,2\""
+   ],
+   "cores": "",
+   "preco": null,
+   "status": "consulta",
+   "maisVendido": false,
+   "img": "img/mbp14.webp"
+  },
+  {
+   "id": "mbp14-m5pro-24-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Pro",
+   "nome": "MacBook Pro 14\" M5 Pro",
+   "specs": [
+    "Chip M5 Pro 15C/16G",
+    "24GB RAM",
+    "SSD 1TB",
+    "Tela 14,2\""
+   ],
+   "cores": "Prata",
+   "preco": 17599,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mbp14pro.webp"
+  },
+  {
+   "id": "mbp16-m5pro-24-1tb",
+   "categoria": "Notebooks",
+   "marca": "Apple",
+   "linha": "MacBook Pro",
+   "nome": "MacBook Pro 16\" M5 Pro",
+   "specs": [
+    "Chip M5 Pro 18C/20G",
+    "24GB RAM",
+    "SSD 1TB",
+    "Tela 16,2\""
+   ],
+   "cores": "Preto-espacial",
+   "preco": 20199,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/mbp16pro.webp"
+  }
+ ]
+}
