@@ -298,7 +298,7 @@ a{color:inherit}
           <div class="price">
             ${p.status === 'disponivel' && p.preco ? `<b>${esc(brl(p.preco))}</b><small>Preço final, envio incluso</small>` : `<span class="ask">Sob consulta</span>`}
           </div>
-          <a class="btn wa" href="${esc(waLink(p))}" target="_blank" rel="noopener">${p.status === 'disponivel' ? 'Pedir no WhatsApp' : 'Consultar no WhatsApp'}</a>
+          <a class="btn wa" data-pid="${esc(p.id)}" data-nome="${esc(p.nome + ' ' + (p.specs||[]).slice(0,2).join(' '))}" href="${esc(waLink(p))}" target="_blank" rel="noopener">${p.status === 'disponivel' ? 'Pedir no WhatsApp' : 'Consultar no WhatsApp'}</a>
         </div>
       </article>`).join('');
   };
@@ -308,6 +308,14 @@ a{color:inherit}
     chips.innerHTML = linhas.map(l => `<button class="chip" type="button" aria-pressed="${l === filtro}" data-f="${esc(l)}">${esc(l)}</button>`).join('');
   };
 
+  const gc = (path, title) => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path, title, event: true }); } catch (e) {} };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a.wa'); if (!a) return;
+    if (a.dataset.pid) gc('whatsapp/' + a.dataset.pid, 'WhatsApp: ' + a.dataset.nome);
+    else gc('whatsapp/geral', 'WhatsApp: botão geral');
+  });
+  const hashOrigem = location.hash.slice(1);
+  if (ORIGENS[hashOrigem]) window.addEventListener('load', () => gc('origem/' + hashOrigem, 'Visita pelo ' + ORIGENS[hashOrigem]));
   chips.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filtro = b.dataset.f; buildChips(); render(); });
   q.addEventListener('input', () => { if (q.value.trim() && filtro !== 'Todos') { filtro = 'Todos'; buildChips(); } render(); });
   ord.addEventListener('change', render);
@@ -325,5 +333,6 @@ a{color:inherit}
     .catch(() => { document.getElementById('updated').textContent = 'Não foi possível carregar os preços agora. Chame no WhatsApp.'; grid.innerHTML = ''; });
 }
 </script>
+<script data-goatcounter="https://wesleyleme.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
