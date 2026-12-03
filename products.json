@@ -446,6 +446,385 @@
    "status": "disponivel",
    "maisVendido": false,
    "img": "img/mbp16pro.webp"
+  },
+  {
+   "id": "s26ultra-256",
+   "categoria": "Celulares",
+   "marca": "Samsung",
+   "linha": "Galaxy",
+   "nome": "Galaxy S26 Ultra",
+   "specs": [
+    "256GB",
+    "12GB RAM",
+    "Tela 6,9\"",
+    "Novo e lacrado"
+   ],
+   "cores": "Azul ou branco",
+   "preco": 7099,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/s26ultra-256.webp"
+  },
+  {
+   "id": "s26-256",
+   "categoria": "Celulares",
+   "marca": "Samsung",
+   "linha": "Galaxy",
+   "nome": "Galaxy S26",
+   "specs": [
+    "256GB",
+    "12GB RAM",
+    "Novo e lacrado"
+   ],
+   "cores": "Violeta ou preto",
+   "preco": 5299,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/s26-256.webp"
+  },
+  {
+   "id": "a57-256",
+   "categoria": "Celulares",
+   "marca": "Samsung",
+   "linha": "Galaxy",
+   "nome": "Galaxy A57",
+   "specs": [
+    "256GB",
+    "8GB RAM",
+    "5G"
+   ],
+   "cores": "Roxo ou cinza",
+   "preco": 3099,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/a57-256.webp"
+  },
+  {
+   "id": "redminote15pro-256",
+   "categoria": "Celulares",
+   "marca": "Xiaomi",
+   "linha": "Redmi",
+   "nome": "Redmi Note 15 Pro",
+   "specs": [
+    "256GB",
+    "8GB RAM",
+    "5G"
+   ],
+   "cores": "Preto",
+   "preco": 2299,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/redminote15pro-256.webp"
+  },
+  {
+   "id": "pocof8pro-256",
+   "categoria": "Celulares",
+   "marca": "Xiaomi",
+   "linha": "Poco",
+   "nome": "Poco F8 Pro",
+   "specs": [
+    "256GB",
+    "12GB RAM",
+    "5G"
+   ],
+   "cores": "",
+   "preco": 3599,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/pocof8pro-256.webp"
+  },
+  {
+   "id": "bleuchanel-edp-100",
+   "categoria": "Perfumes",
+   "marca": "Chanel",
+   "linha": "Perfume masculino",
+   "nome": "Bleu de Chanel",
+   "specs": [
+    "Eau de Parfum",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 1199,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/bleuchanel-edp-100.webp"
+  },
+  {
+   "id": "goodgirl-edp-80",
+   "categoria": "Perfumes",
+   "marca": "Carolina Herrera",
+   "linha": "Perfume feminino",
+   "nome": "Good Girl",
+   "specs": [
+    "Eau de Parfum",
+    "80ml"
+   ],
+   "cores": "",
+   "preco": 589.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/goodgirl-edp-80.webp"
+  },
+  {
+   "id": "212vipmen-edt-100",
+   "categoria": "Perfumes",
+   "marca": "Carolina Herrera",
+   "linha": "Perfume masculino",
+   "nome": "212 VIP Men",
+   "specs": [
+    "Eau de Toilette",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 469.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/212vipmen-edt-100.webp"
+  },
+  {
+   "id": "libre-edp-90",
+   "categoria": "Perfumes",
+   "marca": "Yves Saint Laurent",
+   "linha": "Perfume feminino",
+   "nome": "Libre",
+   "specs": [
+    "Eau de Parfum",
+    "90ml"
+   ],
+   "cores": "",
+   "preco": 779.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/libre-edp-90.webp"
+  },
+  {
+   "id": "asad-edp-100",
+   "categoria": "Perfumes",
+   "marca": "Lattafa",
+   "linha": "Perfume árabe masculino",
+   "nome": "Asad",
+   "specs": [
+    "Eau de Parfum",
+    "100ml"
+   ],
+   "cores": "",
+   "preco": 199.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/asad-edp-100.webp"
+  },
+  {
+   "id": "cdnintense-edt-105",
+   "categoria": "Perfumes",
+   "marca": "Armaf",
+   "linha": "Perfume árabe masculino",
+   "nome": "Club de Nuit Intense Man",
+   "specs": [
+    "Eau de Toilette",
+    "105ml"
+   ],
+   "cores": "",
+   "preco": 209.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/cdnintense-edt-105.webp"
+  },
+  {
+   "id": "airpodspro3",
+   "categoria": "Áudio",
+   "marca": "Apple",
+   "linha": "Fone de ouvido",
+   "nome": "AirPods Pro 3",
+   "specs": [
+    "Cancelamento de ruído",
+    "Estojo USB-C"
+   ],
+   "cores": "",
+   "preco": 1799,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/airpodspro3.webp"
+  },
+  {
+   "id": "watch11-46",
+   "categoria": "Relógios",
+   "marca": "Apple",
+   "linha": "Apple Watch",
+   "nome": "Apple Watch Series 11",
+   "specs": [
+    "46mm",
+    "GPS"
+   ],
+   "cores": "Rose gold",
+   "preco": 2999,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/watch11-46.webp"
+  },
+  {
+   "id": "watchultra3",
+   "categoria": "Relógios",
+   "marca": "Apple",
+   "linha": "Apple Watch",
+   "nome": "Apple Watch Ultra 3",
+   "specs": [
+    "49mm",
+    "GPS + Celular"
+   ],
+   "cores": "Titânio natural com pulseira azul",
+   "preco": 4999,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/watchultra3.webp"
+  },
+  {
+   "id": "jblflip7",
+   "categoria": "Áudio",
+   "marca": "JBL",
+   "linha": "Caixa de som",
+   "nome": "JBL Flip 7",
+   "specs": [
+    "Bluetooth",
+    "35W",
+    "À prova d'água"
+   ],
+   "cores": "Vermelho, roxo ou rosa",
+   "preco": 869.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/jblflip7.webp"
+  },
+  {
+   "id": "jblcharge6",
+   "categoria": "Áudio",
+   "marca": "JBL",
+   "linha": "Caixa de som",
+   "nome": "JBL Charge 6",
+   "specs": [
+    "Bluetooth",
+    "45W",
+    "À prova d'água"
+   ],
+   "cores": "Roxo",
+   "preco": 1099,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/jblcharge6.webp"
+  },
+  {
+   "id": "jackdaniels-1l",
+   "categoria": "Bebidas",
+   "marca": "Jack Daniel's",
+   "linha": "Whisky",
+   "nome": "Jack Daniel's Old No. 7",
+   "specs": [
+    "Tennessee Whiskey",
+    "1 litro"
+   ],
+   "cores": "",
+   "preco": 179.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/jackdaniels-1l.webp",
+   "aviso": "Venda proibida para menores de 18 anos"
+  },
+  {
+   "id": "chivas12-1l",
+   "categoria": "Bebidas",
+   "marca": "Chivas Regal",
+   "linha": "Whisky",
+   "nome": "Chivas Regal 12 anos",
+   "specs": [
+    "Blended Scotch",
+    "1 litro"
+   ],
+   "cores": "",
+   "preco": 199.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/chivas12-1l.webp",
+   "aviso": "Venda proibida para menores de 18 anos"
+  },
+  {
+   "id": "absolut-1l",
+   "categoria": "Bebidas",
+   "marca": "Absolut",
+   "linha": "Vodka",
+   "nome": "Absolut Vodka",
+   "specs": [
+    "1 litro"
+   ],
+   "cores": "",
+   "preco": 129.9,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/absolut-1l.webp",
+   "aviso": "Venda proibida para menores de 18 anos"
+  },
+  {
+   "id": "jwblue-750",
+   "categoria": "Bebidas",
+   "marca": "Johnnie Walker",
+   "linha": "Whisky",
+   "nome": "Johnnie Walker Blue Label",
+   "specs": [
+    "Blended Scotch",
+    "750ml"
+   ],
+   "cores": "",
+   "preco": 1299,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/jwblue-750.webp",
+   "aviso": "Venda proibida para menores de 18 anos"
+  },
+  {
+   "id": "djineo2-combo",
+   "categoria": "Drones",
+   "marca": "DJI",
+   "linha": "Drone",
+   "nome": "DJI Neo 2 Fly More Combo",
+   "specs": [
+    "Câmera 4K",
+    "Baterias extras"
+   ],
+   "cores": "",
+   "preco": 3399,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/djineo2-combo.webp"
+  },
+  {
+   "id": "osmoaction5pro",
+   "categoria": "Câmeras",
+   "marca": "DJI",
+   "linha": "Câmera de ação",
+   "nome": "Osmo Action 5 Pro",
+   "specs": [
+    "Standard Combo",
+    "À prova d'água"
+   ],
+   "cores": "",
+   "preco": 2899,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/osmoaction5pro.webp"
+  },
+  {
+   "id": "osmopocket4-creator",
+   "categoria": "Câmeras",
+   "marca": "DJI",
+   "linha": "Câmera estabilizada",
+   "nome": "Osmo Pocket 4",
+   "specs": [
+    "Creator Combo",
+    "Estabilizador de 3 eixos"
+   ],
+   "cores": "",
+   "preco": 4699,
+   "status": "disponivel",
+   "maisVendido": false,
+   "img": "img/osmopocket4-creator.webp"
   }
  ]
 }
