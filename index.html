@@ -250,7 +250,7 @@ a{color:inherit}
   const chips = document.getElementById('chips');
   const q = document.getElementById('q');
   const ord = document.getElementById('ord');
-  let data = { produtos: [] }, filtro = 'Mais vendidos', phone = '5511984499496';
+  let data = { produtos: [] }, filtro = 'Todos', phone = '5511984499496';
 
   const laptop = (linha) => {
     const tone = /Pro/.test(linha) ? '#3b4256' : '#9aa6c2';
@@ -304,12 +304,12 @@ a{color:inherit}
   };
 
   const buildChips = () => {
-    const linhas = ['Mais vendidos', 'Todos', ...new Set(data.produtos.map(p => p.categoria))];
+    const linhas = ['Todos', 'Mais vendidos', ...new Set(data.produtos.map(p => p.categoria))];
     chips.innerHTML = linhas.map(l => `<button class="chip" type="button" aria-pressed="${l === filtro}" data-f="${esc(l)}">${esc(l)}</button>`).join('');
   };
 
   chips.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filtro = b.dataset.f; buildChips(); render(); });
-  q.addEventListener('input', render);
+  q.addEventListener('input', () => { if (q.value.trim() && filtro !== 'Todos') { filtro = 'Todos'; buildChips(); } render(); });
   ord.addEventListener('change', render);
 
   fetch('products.json', { cache: 'no-store' })
